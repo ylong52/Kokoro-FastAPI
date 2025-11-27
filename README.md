@@ -134,6 +134,19 @@ with client.audio.speech.with_streaming_response.create(
   <img src="assets/webui-screenshot.png" width="42%" alt="Web UI Screenshot" style="border: 2px solid #333; padding: 10px;">
 </div>
 
+### Demo Video
+
+<details>
+<summary>文字转语音演示视频（点击展开）</summary>
+
+> - 文件路径：`docs/tts-demo.mp4`  
+> - 在浏览器中打开：双击文件或使用 `file:///` 本地链接即可在默认浏览器中播放  
+> - 视频内容：演示 Web 端多语音文本朗读流程
+
+<video src="docs/tts-demo.mp4" controls width="100%"></video>
+
+</details>
+
 </details>
 
 ## Features 
